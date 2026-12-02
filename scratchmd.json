@@ -1,12 +1,12 @@
 {
-  "version": "0.3.238",
+  "version": "0.3.239",
   "description": "Scratch content management CLI",
   "homepage": "https://github.com/whalesync/scratch-cli",
   "license": "Proprietary",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/whalesync/scratch-cli/releases/download/v0.3.238/scratchmd_windows_amd64.zip",
-      "hash": "4597403fdb93fba40130bab04ba14e8643c9d3742870aaa512924b588897f344",
+      "url": "https://github.com/whalesync/scratch-cli/releases/download/v0.3.239/scratchmd_windows_amd64.zip",
+      "hash": "e0abaf42307d0885ca2749695ceea38571030708c760734679aa09fd250cf077",
       "bin": "scratchmd.exe"
     }
   }
