@@ -3,6 +3,7 @@
   "description": "Scratch content management CLI",
   "homepage": "https://github.com/whalesync/scratch-cli",
   "license": "Proprietary",
+  "notes": "scratchmd is no longer distributed and will not receive updates. Uninstall it with: scoop uninstall scratchmd",
   "architecture": {
     "64bit": {
       "url": "https://github.com/whalesync/scratch-cli/releases/download/v0.3.239/scratchmd_windows_amd64.zip",
